@@ -1,0 +1,309 @@
+/*about section*/
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+.padt {
+  padding-top:15%;
+}
+.padb {
+  padding-bottom:20%;
+}
+.content h2{
+    font-size:40px;
+}
+
+.Webpage {
+  background-color: black;
+}
+.Webpage .logo img{
+  width:190px;
+  height:32px;
+  margin:0px 13px 0px 47px; 
+}
+
+.Webpage .logo .header a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin: 0px 8px 10px 30px;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.Webpage .logo .header a:hover {
+  border-bottom: 1px solid rgb(165,0,0);
+}
+
+.Webpage .logo .header span {
+  color: white;
+  font-size:20px;
+  font-weight: 800;
+  margin: 0px 10px 0px 120px;
+  border-bottom:3px solid rgb(165,0,0);
+  padding-bottom:4px;
+}
+
+/* carrer section*/
+
+
+.carrersection .news {
+  position: relative;
+  min-height: 60vh;
+  color: white;
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.carrersection .news::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('../img/carrer.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.5; 
+  z-index: 0;
+}
+
+.carrersection .news * {
+  position: relative;
+  z-index: 1; 
+}
+
+.news h6{
+  color:white;
+  font-size:15px;
+  font-weight: 600;
+  letter-spacing: 00.1rem;
+  text-transform: capitalize;
+  line-height:25px;
+}
+.carrersection h1{
+  color:rgb(255, 255, 255);
+  margin:80px 0px 30px 0px;
+  font-size:45px;
+  font-weight: 700;
+}
+.content  h1{
+  color:rgb(165,0,0);
+  margin-bottom:0px !important;
+  text-transform: uppercase;
+  font-weight:800;
+}
+.news a{
+  color:white;
+  background-color:rgba(165, 0, 0, 0.985);
+  display:inline-block;
+  margin-top:20px;
+  border-radius:0.2rem;
+  font-size:23px;
+  text-decoration: none;
+  padding: 1.1rem 1.7rem;
+  letter-spacing: 0.03em;
+  transition: 0.3s ease;
+  font-weight:700;
+}
+.news a:hover{
+  background-color:rgba(165, 0, 0, 0.778);
+}
+
+/*job section*/
+.jobsection{
+  background-color: rgb(0, 0, 0);
+}
+
+.jobsection .jobimg img{
+  width: 300px;
+  margin-top:15px;
+}
+.jobsection .jobimg h5{
+  color:whitesmoke;
+  margin-top:8px;
+}
+.jobsection .jobimg .job img{
+  width:150px;
+}
+.jobsection .jobimg h1{
+  color:rgb(255, 255, 255);
+  font-weight:750;
+}
+.jobsection .jobimg li::marker {
+  font-size:30px;  
+  color: rgb(165,0,0);  
+}
+.jobsection .jobimg li p{
+  color:rgb(255, 255, 255);
+}
+
+/*center section*/
+.centerpart .center p{
+    color:white;
+}
+.centerpart .mission h2{
+  color:white;
+  margin:80px 0px 0px 30px;
+  font-weight: 800;
+}
+
+.centerpart .mission .divider{
+  background-color:rgb(165,0,0);
+  height:5px;
+  width:12vh;
+}
+.centerpart .mission p {
+    color: white;
+    margin: 30px 0px 0px 30px;
+    height: 24em; 
+    line-height: 2em; 
+}
+
+
+/*culture section*/
+
+.culturesection  .culture h1{
+    color: rgb(253, 248, 248);
+    text-transform: uppercase;
+    font-weight:800;
+}
+.culturesection  .culture .divider2{
+  background-color:rgb(165,0,0);
+  height:4px;
+  width:14vh;
+}
+.culturesection  .culture li{
+  color: rgb(165, 0, 0);
+  font-size:25px;
+  font-weight:750;
+}
+.culturesection  .culture p{
+  color: rgb(253, 253, 253);
+  line-height:30px;
+}
+
+
+/*second part culture*/
+.culturesection  .Motiversity img{
+      margin:100px 0px 0px 0px;
+}
+.culturesection  .Motiversity h1{
+  color:white;
+  margin:22% 0px 0px 10px;
+  text-transform: uppercase;
+  font-weight:800;
+}
+.culturesection .Motiversity .divider3{
+  background-color:rgb(165,0,0);
+  height:4px;
+  width:10vh;
+}
+.culturesection .Motiversity p{
+    color:white;
+    line-height:30px;
+}
+
+/*world section*/
+.worldsection .content h1{
+  color:white;
+  font-weight:800;
+}
+.worldsection .content .divider4{
+  background-color:rgb(165,0,0);
+  height:4px;
+  width:10vh;
+}
+
+.worldsection .content p{
+  color:white;
+}
+
+/*end section*/
+.endsection h1{
+  color:white;
+  text-transform: uppercase;
+  font-weight:800;
+}
+.footercontent h1{
+  color:white;
+  margin-top:20%;
+}
+.footercontent p{
+  color:rgb(165 0 0);
+  font-size:20px;
+  font-weight: 700;
+}
+.footercontent h3{
+  color:grey;
+  font-size:20px;
+}
+.footercontent a{
+  color:white;
+  background-color:rgb(165 0 0);
+  display:inline-block;
+  margin-top:20px;
+  border-radius:0.2rem;
+  font-size:23px;
+  text-decoration: none;
+  padding: 1.0rem 1.7rem;
+  letter-spacing: 0.03em;
+  transition: 0.3s ease;
+  font-weight: 700;
+}
+.footercontent a:hover{
+  background-color:rgba(165, 0, 0, 0.778);
+}
+
+/*footersection*/
+.footersection .endpart{
+  padding: 40px;
+  background-color: black;
+}
+
+.footersection .endpart img {
+  width: 150px;
+  vertical-align: middle;
+}
+.footersection .endpart a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  vertical-align: middle;
+  display: inline-block;
+  transition: 0.2s ease;
+}
+.footersection .endpart a:hover {
+  color: #A50000;
+}
+.footersection .social-icons {
+  float: right;
+}
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  font-size: 20px;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #A50000;
+  transform: scale(1.2);
+}
+
+.footer-content p {
+  color: white;
+  clear: both;
+  margin-top:30px;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom:30px;
+}
